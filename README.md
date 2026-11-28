@@ -138,16 +138,14 @@ I build full-stack apps by day, and I've spent my graduate research rendering th
 
 ```yaml
 whoami:
-  name: Prastut Dahal
   role: Software Engineer
-  based_in: Ohio, USA 🇺🇸
-  from: Nepal 🇳🇵
-  education: M.S. Computer Science (4.0)
+  home: Ohio 🇺🇸 · from Nepal 🇳🇵
+  degree: M.S. CS · 4.0 GPA
 
-current_mission:
-  - Enterprise full-stack apps 🏗️
-  - Secure SSO & identity 🔐
-  - Agentic AI workflows 🤖
+mission:
+  - Full-stack apps 🏗️
+  - Secure SSO 🔐
+  - Agentic AI 🤖
 ```
 
 </td>
@@ -156,12 +154,12 @@ current_mission:
 ```yaml
 loves:
   - 3D on the web 🧊
-  - Scientific visualization 🌞
-  - Clean, fast UIs ✨
+  - Science viz 🌞
+  - Fast, clean UIs ✨
 
 fun_facts:
-  - Rendered the Sun's loops in CUDA ☀️
-  - Shipped a site in 10 days 🚀
+  - Rendered the Sun ☀️
+  - Site shipped in 10 days 🚀
   - Hackathon winner 🏆
 ```
 
@@ -191,7 +189,7 @@ fun_facts:
 
 <div align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=dahalprastut&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true&hide=stars,issues&bg_color=0D1117&title_color=60A5FA&icon_color=7C3AED&text_color=9CA3AF" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dahalprastut&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=9CA3AF&langs_count=6" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dahalprastut&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=9CA3AF&langs_count=6&hide=jupyter%20notebook" alt="Top languages" />
   <br/>
   <img src="https://streak-stats.demolab.com/?user=dahalprastut&theme=tokyonight&hide_border=true&background=0D1117&ring=7C3AED&fire=60A5FA&currStreakLabel=60A5FA" alt="GitHub streak" />
 </div>
