@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,55:2563eb,100:7c3aed&height=190&section=header&text=Prastut%20Dahal&fontSize=46&fontColor=ffffff&animation=twinkling&fontAlignY=34&desc=Software%20Engineer%20%E2%80%A2%20Full-Stack%20%E2%80%A2%203D%20Web%20%26%20Visualization&descSize=17&descAlignY=56" width="100%" alt="Prastut Dahal" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,55:2563eb,100:7c3aed&height=190&section=header&text=Prastut%20Dahal&fontSize=46&fontColor=ffffff&animation=twinkling&fontAlignY=34&desc=Software%20Engineer%20%E2%80%A2%20Full-Stack%20%E2%80%A2%203D%20Web%20and%20Visualization&descSize=17&descAlignY=56" width="100%" alt="Prastut Dahal" />
 
 <a href="https://www.prastutdahal.com/">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=640&lines=Software+Engineer+%40+Actual+Reality+Technologies;M.S.+Computer+Science+%40+BGSU+%E2%80%94+4.0+GPA;React+%C2%B7+Next.js+%C2%B7+TypeScript+%C2%B7+Three.js+%C2%B7+CUDA;From+Nepal+to+Ohio+%E2%80%94+building+beautiful+software" alt="Typing intro" />
