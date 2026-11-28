@@ -113,6 +113,8 @@ I build full-stack apps by day, and I've spent my graduate research rendering th
 ## 🚀 Featured Projects
 
 <div align="center">
+  <a href="https://github.com/dahalprastut/QEditor"><img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=dahalprastut&repo=QEditor&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=60A5FA&icon_color=7C3AED&text_color=9CA3AF&description_lines_count=2" alt="QEditor" /></a>
+  <a href="https://github.com/dahalprastut/QPrep"><img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=dahalprastut&repo=QPrep&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=60A5FA&icon_color=7C3AED&text_color=9CA3AF&description_lines_count=2" alt="QPrep" /></a>
   <a href="https://github.com/dahalprastut/sahara"><img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=dahalprastut&repo=sahara&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=60A5FA&icon_color=7C3AED&text_color=9CA3AF&description_lines_count=2" alt="sahara" /></a>
   <a href="https://github.com/dahalprastut/LoopComparison"><img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=dahalprastut&repo=LoopComparison&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=60A5FA&icon_color=7C3AED&text_color=9CA3AF&description_lines_count=2" alt="LoopComparison" /></a>
   <a href="https://github.com/dahalprastut/My3DRoom"><img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=dahalprastut&repo=My3DRoom&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=60A5FA&icon_color=7C3AED&text_color=9CA3AF&description_lines_count=2" alt="My3DRoom" /></a>
@@ -123,11 +125,12 @@ I build full-stack apps by day, and I've spent my graduate research rendering th
 
 | | Project | What it is |
 | :-: | --- | --- |
-| 💚 | **[Sahara](https://github.com/dahalprastut/sahara)** | Wearable-powered mental-health companion for Nepali students and professionals. LightGBM on Fitbit HRV, sleep and heart-rate data, plus two AI agents with RAG over counselling guidelines. <br/><sub>React Native · FastAPI · LightGBM · Claude API</sub> |
-| 🌞 | **[Coronal Loop Visualization](https://etd.ohiolink.edu/acprod/odb_etd/etd/r/1501/10?clear=10&p10_accession_num=bgsu1752164712461603)** | M.S. thesis: an interactive 3D pipeline for solar coronal loops using volume ray casting. <br/><sub>CUDA · Volume Rendering · Three.js · Scientific Visualization</sub> |
-| ⏱️ | **Techtrix Hackathon — Winner** | Real-time queue-management app for banks and large organizations, with live updates via Firestore and Cloud Functions. <br/><sub>React Native · Firebase · Monorepo</sub> |
-| 📰 | **[YetiYap](https://yetiyap.com/)** | Designed and built a viral news and entertainment platform for Nepali youth: **4,000+ weekly views**. <br/><sub>Adobe XD · GSAP · Node.js</sub> |
-| 🏥 | **[Itahari Medical](https://itaharimedical.com/)** | Redesigned the site and identity of a multi-specialty clinic, from approved mockup to launch in **10 days**. <br/><sub>HTML · SCSS · Vanilla JS · GSAP</sub> |
+| 📄 | **[QEditor](https://github.com/dahalprastut/QEditor)** | A lightweight PDF reader and editor for Windows, macOS and Linux. Edit existing text in the document's own font, sign (draw, type or import), add dates, images and check marks, then save. Installers on [Releases](https://github.com/dahalprastut/QEditor/releases). <br/><sub>Electron · pdf.js · pdf-lib · GitHub Actions</sub> |
+| 🧠 | **[QPrep](https://github.com/dahalprastut/QPrep)** | Learn anything and remember it for good: checks what you already know, builds a daily plan, teaches from your own book or an AI tutor, quizzes you and brings concepts back with spaced repetition. Streaks and a "Memory Garden" keep it fun. <br/><sub>Next.js · TypeScript · Prisma · AI tutor</sub> |
+| 💚 | **[Sahara](https://github.com/dahalprastut/sahara)** | Wearable-powered mental-health companion for Nepali students and professionals, built at the Nepal–US Hackathon. LightGBM on Fitbit HRV, sleep and heart-rate data, plus two AI agents with RAG over counselling guidelines. <br/><sub>React Native · FastAPI · LightGBM · Claude API</sub> |
+| 🌞 | **[LoopComparison](https://github.com/dahalprastut/LoopComparison)** | From my M.S. thesis on solar coronal loops: measures how closely loops generated with different alpha values match. <br/><sub>Python · Scientific Visualization</sub> |
+| 🧊 | **[My3DRoom](https://github.com/dahalprastut/My3DRoom)** | My own room, recreated in 3D for the browser. <br/><sub>Three.js · JavaScript</sub> |
+| 🎙️ | **[AISummary](https://github.com/dahalprastut/AISummary)** | Turns an audio or video file into a transcript. <br/><sub>Python</sub> |
 
 ## ⚡ Quick Intel
 
